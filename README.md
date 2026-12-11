@@ -362,7 +362,24 @@ void assert_failed(uint8_t *file, uint32_t line)
  
 ## Output  :
 
-<img width="1034" height="582" alt="image" src="https://github.com/user-attachments/assets/2b744568-9fdb-4afa-aaec-f976d28ff278" /
+<img width="1034" height="582" alt="image" src="https://github.com/user-attachments/assets/2b744568-9fdb-4afa-aaec-f976d28ff278" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.
+
 
 
 
